@@ -30,8 +30,9 @@ Report the size of each sweep.
 - stalls: budgets, timeouts, repeat waits, a solve that never returns, and joined requests;
 - caches: owner scoping, and a scope that changed under a cached value;
 - what reaches a client: no weights, scores, private reasons or birth data;
-- what reaches the repo: grep every commit's diff and message (`git log -p <base>..HEAD`) and the PR draft for a real person's data, including derived forms such as a dated orb to a natal point, a place's sunrise to the second, or an exact contact minute. A value called "fictional" that matches a real chart is a high finding;
-- old saved records, and old clients reading new fields.
+- what reaches the repo: grep every commit's diff and message (`git log -p <base>..HEAD`) and the PR draft for a real person's data, including derived forms such as a dated orb to a natal point, a place's sunrise to the second, or an exact contact minute. A value called "fictional" that matches a real chart is a high finding. So is a fixture that reproduces a real person's configuration (a real dated sky set against natal points that match theirs), even when no single number matches;
+- old saved records, and old clients reading new fields;
+- the domain's measuring document: where the project keeps a canon of proven and attested claims (the Oracle's `oracle-harness/doctrine/25-the-canon.md`), check every domain rule the branch encodes against the entries it touches. A contradiction is at least medium. A rule presented as tradition where the canon is silent should be labelled as the project's own.
 
 **Read the words as code.**
 - Run `git log --format=%B <base>..<head>` and check every sentence of every commit message on the branch, one by one, against the code at that commit. Then do the same for the PR draft, the docs and the comments the change touches.
