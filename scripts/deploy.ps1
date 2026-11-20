@@ -181,6 +181,11 @@ Deploy-Symlink "claude\agents\lane-builder.md" (Join-Path $claudeDir 'agents\lan
 Deploy-Symlink "claude\agents\scholar.md" (Join-Path $claudeDir 'agents\scholar.md')
 Deploy-Symlink "claude\agents\writer.md" (Join-Path $claudeDir 'agents\writer.md')
 Deploy-Symlink "claude\agents\reader-critic.md" (Join-Path $claudeDir 'agents\reader-critic.md')
+# The four auditors of the whole, each with one way of seeing (first run on Organon, 2026-11-20): the elements, the
+# page as a newcomer meets it, the words, the record
+foreach ($a in 'cartographer', 'visitor', 'philologist', 'archivist') {
+    Deploy-Symlink "claude\agents\$a.md" (Join-Path $claudeDir "agents\$a.md")
+}
 # Loom's roster (apps/loom/agents, its single source) for every project: loom-weaver, loom-burler, the designers,
 # mender, scout, sketch weaver. Inside a Loom shed these take the cards; lane-builder and lane-critic serve work
 # outside Loom (a branch bound for someone else's repository).

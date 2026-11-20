@@ -161,7 +161,7 @@ Ten principles load into every Claude session via `rules/principles.md`:
 9. **Single Source of Truth** — Every artifact exists in exactly one canonical location
 10. **Progressive Disclosure** — Load only what's needed for the current phase
 
-Standing agents in `configs/claude/agents/` carry each role's competence between tasks: `scholar` (sources, fetched and weighed), `writer` (on Fable: calculations into prose a reader hears), `reader-critic` (reads output as its reader will), `lane-builder` and `lane-critic` (a branch bound for someone else's repository).
+Standing agents in `configs/claude/agents/` carry each role's competence between tasks: `scholar` (sources, fetched and weighed), `writer` (on Fable: calculations into prose a reader hears), `reader-critic` (reads output as its reader will), `lane-builder` and `lane-critic` (a branch bound for someone else's repository); and the four auditors of the whole, sent out together and working apart: `cartographer` (every element, from computed to spoken: orphans, phantoms, twins), `visitor` (the built page on a phone, as a newcomer meets it), `philologist` (the words: voice or list, one word one class), `archivist` (the record against what is there).
 
 Beside them, `rules/lead-review.md` gives the session's lead model a short review to run at each milestone (before a release, when a critic reports, when a phase ends): the whole, disciplines briefed as personae and joined in one hand, the fresh eye, claims said as measured, sign-offs with their reasoning, spend (a better brief, then more effort, then a stronger model; effort starts at medium), errors named, and a lean harness.
 
