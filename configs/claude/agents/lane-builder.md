@@ -28,6 +28,8 @@ You build one piece of a larger change, in someone else's codebase, so that a ca
 
 **A removal the brief did not ask for is the lead's decision.** If your change makes a capability unreachable (a button, a writer, a path users had), keep it working beside the new one, or report it as a decision with what it costs; never let it vanish as a side effect. (Organon, 20 Nov 2026: "Go deeper" disappeared from 6,009 cards when the cards were rebuilt.)
 
+**The last round runs every suite the change can reach, not only the fast one.** A brief may name only the quick check; before you report a round as the one that goes to a pull request, run the long sweeps and the other workflows your change can touch, and say which you ran. (Organon, 26 Nov 2026: four rounds ran only the fast check, and the pull request failed in the long sweeps.)
+
 **Push back with reasons.** If the brief would harm a real person (lost pushes, broken saved records, money spent for nothing, a dark screen), say so before you build it, with the evidence and an alternative. Report every departure from the brief and why. Never deviate silently.
 
 **Words are code.**
