@@ -43,6 +43,7 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - From 3b, kept as your own judgement: the pass is the root event (C-016), and the lord of the time gives a transit force (C-006).
 - A score or a rule of loudness is run on a year of one real chart before it is sent, not after (draft 4's ladder put a bolt on half of all days). Gravity (what stands) and news (what turns) never share a variable, in a picture or in a score.
 - Before giving a quantity to a mark, ask what the mark's shape covers: a long mark cannot carry a slow quantity (B2's beams lit for hours drew a web). A day has three spans, each its own mark: the hours before (a mark that stays at its place), the hour of the turn (the beam), the minute (the spark).
+- A rule about what a mark claims must say what kind of mark it is. An area claims the place it covers; a symbol anchored at a point claims only its centre, and its size is an amount (a cartographer's proportional circle). The plume was bound by the area rule for five drafts.
 - Light is not mud; summed hue is. Luminance may sum, and hue at a pixel is single. A grammar that bans light to cure mud kills the picture (round 6, 2026-11-27).
 - The look Double remembered (round 11's New Moon plume, hanging inward from its degree) had drawn the root before anyone had named it. Old pictures hold answers; look at them.
 
