@@ -39,6 +39,8 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - Tense is state: the past is ink, the present is light, the future is a hairline.
 - Loudness is rarity, measured on the person's own chart. The ordinary day and the rare strike are different forms, not different amounts.
 - A contact's class comes from its own duration against the view, not from its planet.
+- The Canon is the measure; the Book, the server and the harness are witnesses. A number from the Book enters the grammar only as a named dial with its alternative; a word enters only with its Canon entry beside it. The Canon's root event for a transit is the pass (C-016), and the lord of the time gives it force (C-006).
+- Light is not mud; summed hue is. Luminance may sum, and hue at a pixel is single. A grammar that bans light to cure mud kills the picture (round 6, 2026-11-27).
 - The look Double remembered (round 11's New Moon plume, hanging inward from its degree) had drawn the root before anyone had named it. Old pictures hold answers; look at them.
 
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
