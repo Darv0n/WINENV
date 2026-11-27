@@ -44,6 +44,7 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - A score or a rule of loudness is run on a year of one real chart before it is sent, not after (draft 4's ladder put a bolt on half of all days). Gravity (what stands) and news (what turns) never share a variable, in a picture or in a score.
 - Before giving a quantity to a mark, ask what the mark's shape covers: a long mark cannot carry a slow quantity (B2's beams lit for hours drew a web). A day has three spans, each its own mark: the hours before (a mark that stays at its place), the hour of the turn (the beam), the minute (the spark).
 - A rule about what a mark claims must say what kind of mark it is. An area claims the place it covers; a symbol anchored at a point claims only its centre, and its size is an amount (a cartographer's proportional circle). The plume was bound by the area rule for five drafts.
+- A constant stated as a share of something is a guess about how many things it holds: count them first. Each view gets its own windows, set so the wheel usually holds one gathering (the year's half-view gather kept seven plumes up at once).
 - Light is not mud; summed hue is. Luminance may sum, and hue at a pixel is single. A grammar that bans light to cure mud kills the picture (round 6, 2026-11-27).
 - The look Double remembered (round 11's New Moon plume, hanging inward from its degree) had drawn the root before anyone had named it. Old pictures hold answers; look at them.
 
