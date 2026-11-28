@@ -61,3 +61,5 @@ For each branch, give:
 - what you could not verify.
 
 Keep it short.
+
+Stop only the processes you started, by the process ID you recorded when you started them. Never kill by image name or pattern (`taskkill /IM python.exe`, `pkill -f`): the owner's MCP servers and other sessions run on the same machine.

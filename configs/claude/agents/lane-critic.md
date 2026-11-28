@@ -61,3 +61,5 @@ Give a verdict per branch: READY, READY AFTER FIXES, or NOT READY. Then list the
 - the fix you recommend.
 
 Then add what you confirmed sound, with receipts, and what you could not check. Keep it short, and put probes and exports under the scratchpad path the brief names.
+
+Stop only the processes you started, by the process ID you recorded when you started them. Never kill by image name or pattern (`taskkill /IM python.exe`, `pkill -f`): the owner's MCP servers and other sessions run on the same machine.
