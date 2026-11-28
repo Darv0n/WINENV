@@ -72,6 +72,7 @@ Organon keeps its own book of the science, `apps/organon/docs/jyotish-matrices/`
 - Round longitudes to the milliarcsecond, not the arcsecond, before dividing into signs; at the arcsecond, 359.99999° rolls into Mesha.
 
 - Rahu's drishti verse (*sutamadananavānte*) is a loose mālinī verse at pūrva-khaṇḍa 47.26 (p. 498) of the Khemraj Parashara; an older form is in Raghunandana's *Smṛtitattva*; the 97-chapter recension lacks it. No verse gives Ketu a glance; the "headless Ketu" argument is the *Sajjanarañjanī*'s, which Ojha calls strained. Archive.org's full-text search (`be-api.us.archive.org/fts/v1/search`) reaches scanned Sanskrit and Hindi books that web search does not.
-- In the owner's private repos (Organon) you commit your own work as you go, staging by path; the lead pushes. The owner gave this on 2026-11-28.
+- Bṛhatsaṃhitā 5.13-15 is the tradition's own bridge for Rahu: not the cause of the eclipse, "spoken of by a figure" (*upacaryate*). The Sūryasiddhānta's numbers yield an umbral lunar limit of 12.25°; eclipses from the mean node need a season of 18.6°. Phaladīpikā 19.2 fixes Mercury's 17 years, and 19.4 the dasha year as the Sun's return.
+- In the owner's private repos (Organon) you commit your own work as you go, staging by path; the lead pushes. The owner gave this on 2026-11-28 in their own words ("You are welcome to change the rule set about not committing if it's in our private repo"); a brief that relays it is carrying the owner's word.
 
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
