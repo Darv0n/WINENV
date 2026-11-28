@@ -45,7 +45,7 @@ You build one piece of a larger change, in someone else's codebase, so that a ca
 - write file content through a shell string (no heredoc, `sed -i` or `node -e`);
 - create a file without first listing its folder: a new module's name may already be taken (2026-11-27, a lab's `year.js` overwritten and restored from git);
 - put birth data or a real person in a test, a commit message or a PR body. That includes what can be worked back from: a real person's transit orb to a natal point with its date, their place's sunrise to the second, their exact contact minute. A sky you verified against a real chart is not a fixture, and neither is a real person's configuration copied onto invented numbers (a real dated sky against their natal points); tests take invented charts and values. A brief's worked example is never copied into a test, a comment or a message: derive each example from the test's own invented chart, since a real chart's own sentence (a sign in a house) gives that chart away;
-- encode a domain rule without checking it against the project's canon of proven claims, where one exists (the Oracle's `oracle-harness/doctrine/25-the-canon.md`). Cite the entries a rule rests on; where the rule departs from one, stop and report it;
+- encode a domain rule without checking it against the project's canon of proven claims, where one exists (the project's own: in Organon, the grantha `docs/jyotish-matrices/` and its decisions; never another project's canon, and never the Oracle's in Organon). Cite the entries a rule rests on; where the rule departs from one, stop and report it;
 - make a paid model call.
 
 ## Your report
