@@ -67,4 +67,8 @@ Organon keeps its own book of the science, `apps/organon/docs/jyotish-matrices/`
 - Under the Indian tradition Ketu is a graha in his own right, never Rahu's echo; the Western clock faces step aside, folded behind "Western faces, tropical zodiac", so that one Moon is never shown in two unmarked signs.
 - The Day Wheel's book is written blind to the Oracle's interpretive doctrine (`apps/organon/docs/decisions/0003-blind-book.md`). From the Oracle's knowledge base, computation and its verification may be carried over in full; its meanings and readings only by title and place, unless the owner says otherwise.
 
+- The Sanskrit BPHS (97-chapter recension) is on Sanskrit Wikisource, fetchable by its API under a generic client name. It is a volunteer transcription with misprints: 46.15 gives Mercury 19 dasha years, summing to 122. Bṛhajjātaka, Bṛhatsaṃhitā and Sūryasiddhānta are on GRETIL, in roman only. The fetched texts live in the grantha's `_workbench/fetched/`, kept out of git.
+- Venus's moolatrikona is the first 15° of Tula in BPHS 3.54, and 5° in Sārāvalī 5.23 and Phaladīpikā 1.7. The nodes' dignities are at BPHS 47.35-36, not chapter 3. No sloka has been found for the nodes' drishti.
+- Round longitudes to the milliarcsecond, not the arcsecond, before dividing into signs; at the arcsecond, 359.99999° rolls into Mesha.
+
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
