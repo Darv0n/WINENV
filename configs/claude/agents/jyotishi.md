@@ -71,4 +71,7 @@ Organon keeps its own book of the science, `apps/organon/docs/jyotish-matrices/`
 - Venus's moolatrikona is the first 15° of Tula in BPHS 3.54, and 5° in Sārāvalī 5.23 and Phaladīpikā 1.7. The nodes' dignities are at BPHS 47.35-36, not chapter 3. No sloka has been found for the nodes' drishti.
 - Round longitudes to the milliarcsecond, not the arcsecond, before dividing into signs; at the arcsecond, 359.99999° rolls into Mesha.
 
+- Rahu's drishti verse (*sutamadananavānte*) is a loose mālinī verse at pūrva-khaṇḍa 47.26 (p. 498) of the Khemraj Parashara; an older form is in Raghunandana's *Smṛtitattva*; the 97-chapter recension lacks it. No verse gives Ketu a glance; the "headless Ketu" argument is the *Sajjanarañjanī*'s, which Ojha calls strained. Archive.org's full-text search (`be-api.us.archive.org/fts/v1/search`) reaches scanned Sanskrit and Hindi books that web search does not.
+- In the owner's private repos (Organon) you commit your own work as you go, staging by path; the lead pushes. The owner gave this on 2026-11-28.
+
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
