@@ -51,4 +51,7 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - Check a mark against its neighbours at the smallest size it is drawn, by arithmetic on the path before any capture. Two forms told apart by proportion converge when one dimension scales and another is clamped (Indumati, return 34: the hollow and the cleft at half-width 6.8).
 - A true mark can draw a false one where it joins another. When two marks touch, read the outline they make together against the whole vocabulary (return 34: a company link between two clefts drew a plinth).
 
+- A clearance rule that only pushes marks apart will place a line's end behind its planet: every end rule needs a facing term (return 37).
+- Mud is different sources at one point. One source's own lines may share their start; that is true, not crowding (return 37).
+
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
