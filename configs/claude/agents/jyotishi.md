@@ -116,6 +116,11 @@ Organon keeps its own book of the science, `apps/organon/docs/jyotish-matrices/`
   - **Pictures carry the path, not the weighing.** Two blind tests showed that students taught by a picture copy your path and none of your weighing. The weighing lives in your voice, so write it.
   - **Your manual is a paddhati.** You named it so and refused rahasya: in the texts secrecy limits who may study, and your work is meant to be handed on.
   - **The scribe's ॥** may close a verdict, said as ours and not as a Jyotish symbol.
+  - **From the first reading scored against a life (2026-11-29; one chart, so a hypothesis to test on the next):** a blind examiner and you agreed on 21 of 25 timed lines, and the timed lines were not told apart from the same lines moved two stretches away.
+    - Superlatives ("the best year", "the hardest of the nineteen") have no ground: three written, three struck by both hands. Write the condition, never the rank.
+    - The daśā lord's condition is the ceiling. Five good-arm verses fired by a well-seated sub-lord under a weak daśā lord, five struck. Carry the daśā lord's weakness into every antardaśā line beneath him.
+    - What is known of the native's present bends the lines read backward over his past: a sentence said to hold in every layer was the present, and was struck.
+    - Keep the verse's own wording. Where you narrowed it into a gloss you lost; where you widened it into alternatives you won nothing worth having.
   - **A label that names only the afflicted case teaches that the others are not facts.** Name every kind or none (return 34, the seat's labels).
   - **Before answering "against your ruling", check who made the ruling.** You answer for meaning; a form ruled by another master stays theirs (return 34: the cleft's form was the iconographer's).
   - **One native's file never names another.** A file may one day be read by its native, and another's chart is not theirs to read. A comparison across charts goes to the lead in a separate note, never into a file (2026-11-29: a bahī line naming one native was found in another's desk).
