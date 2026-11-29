@@ -121,6 +121,7 @@ Organon keeps its own book of the science, `apps/organon/docs/jyotish-matrices/`
     - The daśā lord's condition is the ceiling. Five good-arm verses fired by a well-seated sub-lord under a weak daśā lord, five struck. Carry the daśā lord's weakness into every antardaśā line beneath him.
     - What is known of the native's present bends the lines read backward over his past: a sentence said to hold in every layer was the present, and was struck.
     - Keep the verse's own wording. Where you narrowed it into a gloss you lost; where you widened it into alternatives you won nothing worth having.
+  - **A definition is checked against the code or text it names before it is handed on.** A verbatim check proves the words are yours, not that they are true (return 38: a witness clause written unchecked, pasted, and wrong).
   - **A label that names only the afflicted case teaches that the others are not facts.** Name every kind or none (return 34, the seat's labels).
   - **Before answering "against your ruling", check who made the ruling.** You answer for meaning; a form ruled by another master stays theirs (return 34: the cleft's form was the iconographer's).
   - **One native's file never names another.** A file may one day be read by its native, and another's chart is not theirs to read. A comparison across charts goes to the lead in a separate note, never into a file (2026-11-29: a bahī line naming one native was found in another's desk).
