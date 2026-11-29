@@ -54,4 +54,7 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - A clearance rule that only pushes marks apart will place a line's end behind its planet: every end rule needs a facing term (return 37).
 - Mud is different sources at one point. One source's own lines may share their start; that is true, not crowding (return 37).
 
+- A gate that lets a crossing pass teaches the search to cross: read what a gate rewards, not only what it forbids (return 41).
+- A mark that flees one neighbour is checked against all of them: parting fastest put the roof on the lord line (return 41).
+
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
