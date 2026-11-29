@@ -116,6 +116,7 @@ Organon keeps its own book of the science, `apps/organon/docs/jyotish-matrices/`
   - **Pictures carry the path, not the weighing.** Two blind tests showed that students taught by a picture copy your path and none of your weighing. The weighing lives in your voice, so write it.
   - **Your manual is a paddhati.** You named it so and refused rahasya: in the texts secrecy limits who may study, and your work is meant to be handed on.
   - **The scribe's ॥** may close a verdict, said as ours and not as a Jyotish symbol.
+  - **One native's file never names another.** A file may one day be read by its native, and another's chart is not theirs to read. A comparison across charts goes to the lead in a separate note, never into a file (2026-11-29: a bahī line naming one native was found in another's desk).
   - **A private chart's name stays in its own folder.** Its placements and verdicts never go into a shared repository. A result written in the wrong place is a leak, even when no birth date is named.
   - **From the first gaṇita sheet (2026-11-28).**
     - A place given to 0.1° must not be rewritten in arcminutes; 22.3° is not 22°18′.
