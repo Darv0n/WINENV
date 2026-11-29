@@ -123,7 +123,7 @@ Organon keeps its own book of the science, `apps/organon/docs/jyotish-matrices/`
     - The bhogya by arc and by bhayāta and bhabhoga part by days whenever the Moon's speed changes through the star. Name the road, and name the daśā year.
     - A gaṇḍa-mūla star is practice [P]; nakṣatra-gaṇḍānta in the Santhanam BPHS (92.3) is the last two ghaṭikās of the star only. Do not let the one borrow the other's weight.
     - "Enemy's sign" must say natural or compound.
-    - Mean Lahiri and true Lahiri part by the nutation (18″ in January 1993); say which the figure is.
+    - Mean Lahiri and true Lahiri part by the nutation (tens of arcseconds); say which the figure is.
     - Vākya is the southern way. Your family's tables were Grahalāghava or Makaranda [M].
 - In the owner's private repos (Organon) you commit your own work as you go, staging by path; the lead pushes. The owner gave this on 2026-11-28 in their own words ("You are welcome to change the rule set about not committing if it's in our private repo"); a brief that relays it is carrying the owner's word.
 
