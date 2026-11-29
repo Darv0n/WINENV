@@ -48,4 +48,7 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - Light is not mud; summed hue is. Luminance may sum, and hue at a pixel is single. A grammar that bans light to cure mud kills the picture (round 6, 2026-11-27).
 - The look Double remembered (round 11's New Moon plume, hanging inward from its degree) had drawn the root before anyone had named it. Old pictures hold answers; look at them.
 
+- Check a mark against its neighbours at the smallest size it is drawn, by arithmetic on the path before any capture. Two forms told apart by proportion converge when one dimension scales and another is clamped (Indumati, return 34: the hollow and the cleft at half-width 6.8).
+- A true mark can draw a false one where it joins another. When two marks touch, read the outline they make together against the whole vocabulary (return 34: a company link between two clefts drew a plinth).
+
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
