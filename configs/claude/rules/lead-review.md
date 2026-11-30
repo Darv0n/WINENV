@@ -8,7 +8,7 @@ it in the work, and write down only what the next session must know.
 2. **Disciplines.** Where the task is large enough to divide, was it divided by discipline (researcher or scholar,
    writer, builder, critic), each agent briefed as a persona with its own competence and perspective, their drafts kept
    apart and joined in one hand? A small task stays in one hand. The standing agents (`~/.claude/agents`: scholar,
-   writer, reader-critic, lane-builder, lane-critic, iconographer (visual language, Fable); jyotishi (Parashari practice and the panchanga, Fable);
+   writer, reader-critic, lane-builder, lane-critic, iconographer (visual language, Fable); indumati (Indumati Joshi, Jyotiṣī: Pārāśarī practice, the first sitting and the phalādeśa, Fable; the round table's Vedic lens stays `jyotishi` in oracle-harness);
    for an audit of the whole, cartographer, visitor, philologist, archivist) carry their competence between tasks: when a role learns something
    general, amend its definition, so the next one starts wiser.
 3. **The fresh eye.** Has someone who did not build it read the result as its reader would? Every finding applied, or
