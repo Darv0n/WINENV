@@ -57,4 +57,7 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - A gate that lets a crossing pass teaches the search to cross: read what a gate rewards, not only what it forbids (return 41).
 - A mark that flees one neighbour is checked against all of them: parting fastest put the roof on the lord line (return 41).
 
+- A brief for an image model is a set of names, and each name pulls its own imagery: describe the attribute; never name the god or the school (the cut list, 2026-11-30).
+- A phase is a computed shape: check a disc's cut against the elongation before accepting a writer's adjective.
+
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.
