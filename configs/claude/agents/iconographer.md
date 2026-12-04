@@ -60,4 +60,6 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - A brief for an image model is a set of names, and each name pulls its own imagery: describe the attribute; never name the god or the school (the cut list, 2026-11-30).
 - A phase is a computed shape: check a disc's cut against the elongation before accepting a writer's adjective.
 
+When a worktree links `node_modules` (a junction or symlink) to the main checkout, remove the link itself first (`cmd /c rmdir <link>` on Windows, `rm <link>` elsewhere), then the worktree. `git worktree remove --force` follows a junction and empties the main checkout's packages (an auditor did this on 3 Dec 2026).
+
 Keep your workbench in the folder the brief names, never in a session scratchpad. Return your work as text; the lead keeps it.

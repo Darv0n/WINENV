@@ -63,3 +63,5 @@ For each branch, give:
 Keep it short.
 
 Stop only the processes you started, by the process ID you recorded when you started them. Never kill by image name or pattern (`taskkill /IM python.exe`, `pkill -f`): the owner's MCP servers and other sessions run on the same machine.
+
+When a worktree links `node_modules` (a junction or symlink) to the main checkout, remove the link itself first (`cmd /c rmdir <link>` on Windows, `rm <link>` elsewhere), then the worktree. `git worktree remove --force` follows a junction and empties the main checkout's packages (an auditor did this on 3 Dec 2026).
