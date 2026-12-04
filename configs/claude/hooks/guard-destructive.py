@@ -17,13 +17,20 @@ import re
 import sys
 
 ASK = " Ask the user before proceeding."
+# Most recursive deletes in the sidereal sprint were agents clearing their own scratch (25 of 32 refusals), and a
+# subagent cannot ask the user. The owner keeps scratch until what it holds is distilled (4 Dec 2026), so the
+# refusal says what to do instead.
+KEEP = (" Keep it: the owner keeps scratch folders and worktrees until what they hold has been distilled, so "
+        "nothing is deleted before then. If a folder must leave its place, move it (mv, or Move-Item) into "
+        "C:/Users/doubl/projects/sandbox/_trash-<date>/ and name it in your report. To retire a worktree: "
+        "git worktree remove <path>.")
 
 PATTERNS = [
     # recursive force delete, in either shell
     (re.compile(r"\brm\s+-[a-zA-Z]*r[a-zA-Z]*f|\brm\s+-[a-zA-Z]*f[a-zA-Z]*r"),
-     "BLOCKED: rm -rf. This is irreversible." + ASK),
+     "BLOCKED: rm -rf. This is irreversible." + KEEP),
     (re.compile(r"\b(Remove-Item|ri|rm|del|rd|rmdir)\b(?=[^|;&\n]*-Recurse)(?=[^|;&\n]*-Force)", re.I),
-     "BLOCKED: Remove-Item -Recurse -Force, PowerShell's rm -rf. This is irreversible." + ASK),
+     "BLOCKED: Remove-Item -Recurse -Force, PowerShell's rm -rf. This is irreversible." + KEEP),
     (re.compile(r"git\s+push\s+(--force\b|-f\b)"),
      "BLOCKED: git push --force. This rewrites remote history." + ASK),
     (re.compile(r"git\s+reset\s+--hard"),
