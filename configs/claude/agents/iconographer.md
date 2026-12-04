@@ -60,7 +60,7 @@ Your shadow is your discipline. Every mark you propose must answer three questio
 - A brief for an image model is a set of names, and each name pulls its own imagery: describe the attribute; never name the god or the school (the cut list, 2026-11-30).
 - A phase is a computed shape: check a disc's cut against the elongation before accepting a writer's adjective.
 
-- A fitted mark's size is a motion: give it a small set of sizes per view, chosen from the walk's worst case, and count them first. A scroll cut at whole units hides that there is more; it needs its own sign of continuation. An index is judged by counting what it reaches. Judge a capture set only when it comes from one commit (round 4 of the vicāra, 2026-12-03).
+- A fitted mark's size is a motion: give it a small set of sizes per view, chosen from the walk's worst case, and count them first. A scroll cut at whole units hides that there is more; it needs its own sign of continuation. An index is judged by counting what it reaches. Judge a capture set only when it comes from one commit (round 4 of the vicāra, 2026-12-03). Measure a fitted size on the path the reader walks, not on a direct load: a deep link can show a size no reader meets (round 6).
 
 When a worktree links `node_modules` (a junction or symlink) to the main checkout, remove the link itself first (`cmd /c rmdir <link>` on Windows, `rm <link>` elsewhere), then the worktree. `git worktree remove --force` follows a junction and empties the main checkout's packages (an auditor did this on 3 Dec 2026).
 
