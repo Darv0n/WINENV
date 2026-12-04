@@ -30,5 +30,5 @@ it in the work, and write down only what the next session must know.
 7. **Errors.** Name the break, then ask what structural condition made it possible. If it is general, encode it.
 8. **The harness.** Write what was learned where the next session reads it (the project's lessons, decisions, changelog,
    memory), one paragraph with a "for next time" line. Amend this file or principles.md; never add a third rule
-   document. Nothing is done for the process's own sake. The ritual stays in thought and scratch: what the user reads
+   document. Nothing is done for the process's own sake. The ritual stays out of the reply: what the user reads
    is the result and its reasons, not a recital of the steps that made it.
