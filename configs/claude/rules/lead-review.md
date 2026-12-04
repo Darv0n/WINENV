@@ -14,6 +14,13 @@ it in the work, and write down only what the next session must know.
 3. **The fresh eye.** Has someone who did not build it read the result as its reader would? Every finding applied, or
    declined with the reason said. The lead's own fixes after a review are the least reviewed work: rerun the critic's
    probes on the final commit, and time the checks before pushing.
+   Self-report reveals slips; errors come out only when someone else touches the built thing with another instrument
+   (a browser, the almanac, the rule implemented, the line read aloud), so a report opens with what it did not verify.
+   Tier reviews by the diff, not the round: a round that adds a surface gets the full panel; a pure fix round gets the
+   critic, and each finder rereads its own findings. Every shared source (an agent's definition, a decision's plan, a
+   book's prose, the lead's own rulings and lines) gets a reader who did not write it whenever it changes; a lesson is
+   filed in every definition where the slip could recur, and where the old line lived. A confirmed finding becomes a
+   regression test, required on CI; the critic still writes new probes each round.
 4. **Measures.** Every number says what was measured and where its source stops. What is ours is said as ours.
 5. **Sign-offs.** Bring the user the proposal, why, why it might be wrong, confidence, and what would change your mind.
    Options that complement each other are built as one design; a choice is offered only when they exclude each other.
