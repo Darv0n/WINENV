@@ -53,9 +53,12 @@ from target locations back to this repo. Never copy configs to target locations.
 | YOLO | Bypass all | Active | Trusted agent workflow |
 | SICKO | Bypass all | Disabled | Deep system work, you are the safety net |
 
-The destructive command guard (`configs/claude/hooks/guard-destructive-bash.sh`)
-blocks `rm -rf`, `git push --force`, `git reset --hard`, `git clean -f`,
-`git branch -D`, `git checkout .`, and `DROP DATABASE/TABLE` — even in YOLO mode.
+The destructive command guard (`configs/claude/hooks/guard-destructive.py`, on the Bash and PowerShell tools)
+blocks `rm -rf` and `Remove-Item -Recurse -Force`, `git push --force`, `git reset --hard`, `git clean -f`,
+`git branch -D`, `git checkout .`, `DROP DATABASE/TABLE`, killing processes by name, `git stash`, and
+`git worktree remove --force` through a node_modules link — even in YOLO mode. Each refusal says the safe way.
+`python configs/claude/hooks/guard-destructive.py --selftest` runs its cases. It reads the command's text, so a
+commit message or heredoc that quotes a blocked command is refused too: write such text from a file.
 Only SICKO disables it.
 
 ## Conventions

@@ -251,15 +251,19 @@ claude "scaffold this project based on CLAUDE.md"
 
 ## Safety — What Gets Blocked
 
-These commands are blocked by `guard-destructive-bash.sh` in NORMAL and YOLO modes:
+These commands are blocked by `configs/claude/hooks/guard-destructive.py` (Bash and PowerShell) in NORMAL and YOLO modes:
 
 | Blocked | Safe alternative |
 |---------|-----------------|
 | `rm -rf dir/` | `rm -r dir/` (no force) or `git clean -n` (dry run first) |
 | `git push --force` | `git push --force-with-lease` (safer) |
-| `git reset --hard` | `git stash` then reset, or `git reset --soft` |
+| `git reset --hard` | commit to a branch first, or `git reset --soft` |
 | `git clean -f` | `git clean -n` (dry run) then `git clean -f` manually |
 | `git branch -D` | `git branch -d` (safe delete, fails if unmerged) |
+| `taskkill /IM`, `pkill`, `Stop-Process -Name` | by PID only: `taskkill /PID <pid>`, `Stop-Process -Id <pid>` |
+| `git stash` | commit to your branch (stage by path); `stash list/pop/apply/show` still work |
+| `git worktree remove --force` with a node_modules link inside | remove the link first (`cmd /c rmdir <wt>\node_modules`), then the worktree |
+| `Remove-Item -Recurse -Force` | ask first; it is PowerShell's recursive force delete |
 | `git checkout .` | `git stash` first |
 
 **In SICKO mode:** None of these are blocked. You are the guard.

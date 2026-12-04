@@ -111,7 +111,7 @@ function Enable-Yolo {
 
     Write-Host ""
     Write-Host "  YOLO MODE: ON" -ForegroundColor Red -BackgroundColor Black
-    Write-Host "  Hooks still active. guard-destructive-bash.sh has your back." -ForegroundColor DarkGray
+    Write-Host "  Hooks still active. the destructive-command guard has your back." -ForegroundColor DarkGray
     Write-Host ""
 }
 

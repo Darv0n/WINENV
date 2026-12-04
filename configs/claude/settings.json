@@ -50,11 +50,11 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "Bash",
+        "matcher": "Bash|PowerShell",
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/doubl/anaconda3/python.exe C:/Users/doubl/.claude/hooks/guard-destructive.py",
+            "command": "C:/Users/doubl/anaconda3/python.exe C:/Users/doubl/projects/apps/WINENV/configs/claude/hooks/guard-destructive.py",
             "timeout": 5
           }
         ]

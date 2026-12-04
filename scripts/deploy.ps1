@@ -167,7 +167,7 @@ Write-Step "Claude Code"
 $claudeDir = Join-Path $env:USERPROFILE '.claude'
 Deploy-Symlink "claude\settings.json" (Join-Path $claudeDir 'settings.json')
 Deploy-Symlink "claude\CLAUDE.md" (Join-Path $claudeDir 'CLAUDE.md')
-Deploy-Symlink "claude\hooks\guard-destructive-bash.sh" (Join-Path $claudeDir 'hooks\guard-destructive-bash.sh')
+# the destructive-command guard is registered in settings.json straight from configs\claude\hooks\guard-destructive.py
 # ferry lives in its own repo, apps/ferry (github.com/Darv0n/ferry); the link points there
 Deploy-Symlink "..\..\ferry\ferry.py" (Join-Path $claudeDir 'hooks\ferry.py')
 Deploy-Symlink "claude\rules\principles.md" (Join-Path $claudeDir 'rules\principles.md')
