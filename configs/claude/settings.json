@@ -3,7 +3,6 @@
   "env": {
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
   },
-  "model": "fable",
   "hooks": {
     "SessionStart": [
       {
@@ -21,20 +20,18 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/doubl/anaconda3/python.exe C:/Users/doubl/.claude/hooks/ferry.py land",
+            "command": "\"C:/Users/doubl/anaconda3/python.exe\" -S \"C:/Users/doubl/projects/apps/ferry/ferry.py\" land",
             "timeout": 30
           }
         ]
-      }
-    ],
-    "PreCompact": [
+      },
       {
-        "matcher": "*",
+        "matcher": "startup",
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/doubl/anaconda3/python.exe C:/Users/doubl/.claude/hooks/ferry.py flush",
-            "timeout": 30
+            "command": "\"C:/Users/doubl/anaconda3/python.exe\" -S \"C:/Users/doubl/projects/apps/ferry/ferry.py\" sweep",
+            "timeout": 10
           }
         ]
       }
@@ -51,18 +48,6 @@
         ]
       }
     ],
-    "SessionEnd": [
-      {
-        "matcher": "*",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "C:/Users/doubl/anaconda3/python.exe C:/Users/doubl/.claude/hooks/ferry.py archive",
-            "timeout": 15
-          }
-        ]
-      }
-    ],
     "PreToolUse": [
       {
         "matcher": "Bash",
@@ -71,6 +56,42 @@
             "type": "command",
             "command": "C:/Users/doubl/anaconda3/python.exe C:/Users/doubl/.claude/hooks/guard-destructive.py",
             "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/doubl/anaconda3/python.exe\" -S \"C:/Users/doubl/projects/apps/ferry/ferry.py\" flush",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/doubl/anaconda3/python.exe\" -S \"C:/Users/doubl/projects/apps/ferry/ferry.py\" archive",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/doubl/anaconda3/python.exe\" -S \"C:/Users/doubl/projects/apps/ferry/ferry.py\" tick",
+            "timeout": 10
           }
         ]
       }
