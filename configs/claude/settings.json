@@ -95,6 +95,18 @@
           }
         ]
       }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/doubl/anaconda3/python.exe\" -S \"C:/Users/doubl/projects/apps/ferry/ferry.py\" subagent",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   },
   "statusLine": {
