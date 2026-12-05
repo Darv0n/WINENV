@@ -29,7 +29,9 @@ it in the work, and write down only what the next session must know.
    the reader meets the work: calculations carried into prose, myth and plain speech go to the writer on Fable.
    The user's waiting is a cost too: lanes that can be merged later run in parallel from one base, and the merged whole
    gets one review, rather than build, review and fix in series (Organon, 5 Dec 2026: serial rounds of one to two hours
-   each, where the feared conflict was one line of a test).
+   each, where the feared conflict was one line of a test). A finding is briefed as its class: the builder sweeps for
+   every instance, one test per class, and every open small item rides the same round; leftovers that are not false
+   wait for the next real round, never a round of their own.
 7. **Errors.** Name the break, then ask what structural condition made it possible. If it is general, encode it.
 8. **The harness.** Write what was learned where the next session reads it (the project's lessons, decisions, changelog,
    memory), one paragraph with a "for next time" line. Amend this file or principles.md; never add a third rule
