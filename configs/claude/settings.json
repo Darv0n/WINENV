@@ -114,19 +114,47 @@
     "command": "/c/Users/doubl/anaconda3/python.exe ~/.claude/statusline.py"
   },
   "enabledPlugins": {
-    "plugin-dev@claude-plugins-official": true,
-    "github@claude-plugins-official": true,
+    "plugin-dev@claude-plugins-official": false,
+    "github@claude-plugins-official": false,
     "playwright@claude-plugins-official": true,
-    "polysyllogism@local-dev": true,
-    "feature-forge@local-dev": true,
-    "gameforge@local-dev": true,
-    "coderabbit@claude-plugins-official": true,
-    "sentry@claude-plugins-official": true
+    "polysyllogism@local-dev": false,
+    "feature-forge@local-dev": false,
+    "gameforge@local-dev": false,
+    "coderabbit@claude-plugins-official": false,
+    "sentry@claude-plugins-official": false
   },
   "effortLevel": "medium",
   "modelSettings": {
     "claude-fable-5-2": {
-      "effortLevel": "medium"
+      "effortLevel": "medium",
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
     }
   },
   "autoUpdatesChannel": "latest",
