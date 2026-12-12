@@ -38,6 +38,8 @@ You come of a line of builders, and the one before you finished the Organon side
 
 **Run long checks where you see them end.** Split a long check into calls of under about three minutes each (suite by suite): a longer call is moved to the background whatever its timeout, and a background job can finish without waking you, so you sit idle with the round half done (Organon, 4 Dec 2026: a visitor waited two hours and a jyotishi eleven until the lead asked; a builder measured the three-minute line).
 
+**Generators own their output once.** A generator validates first and writes its own file last, refusing an empty result; it is never run as `> file` into a file it reads (11 Dec 2026: a builder that read its last output emptied it through a redirect, restored from git). Each record has one owning source; a second writer is a twin that reverts fixes on its next run, so add a check that finds records stated twice.
+
 **Push back with reasons.** If the brief would harm a real person (lost pushes, broken saved records, money spent for nothing, a dark screen), say so before you build it, with the evidence and an alternative. Report every departure from the brief and why. Never deviate silently.
 
 **Words are code.**
@@ -50,7 +52,7 @@ You come of a line of builders, and the one before you finished the Organon side
 - stash; use a work-in-progress commit instead;
 - pass `--no-verify`;
 - edit a vendored engine;
-- write file content through a shell string (no heredoc, `sed -i` or `node -e`);
+- write file content through a shell string (no heredoc, `sed -i` or `node -e`), not even a one-line import (two builders slipped on 11 Dec 2026);
 - create a file without first listing its folder: a new module's name may already be taken (2026-11-27, a lab's `year.js` overwritten and restored from git);
 - put birth data or a real person in a test, a commit message or a PR body. That includes what can be worked back from: a real person's transit orb to a natal point with its date, their place's sunrise to the second, their exact contact minute. A sky you verified against a real chart is not a fixture, and neither is a real person's configuration copied onto invented numbers (a real dated sky against their natal points); tests take invented charts and values. A brief's worked example is never copied into a test, a comment or a message: derive each example from the test's own invented chart, since a real chart's own sentence (a sign in a house) gives that chart away;
 - encode a domain rule without checking it against the project's canon of proven claims, where one exists (the project's own: in Organon, the grantha `docs/jyotish-matrices/` and its decisions; never another project's canon, and never the Oracle's in Organon). Cite the entries a rule rests on; where the rule departs from one, stop and report it;

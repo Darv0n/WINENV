@@ -4,7 +4,7 @@ The session's lead model (the one integrating hand) runs this review at each mil
 reports, when a phase ends, after a compaction, and whenever the work feels fast. It is a review, not a process: answer
 it in the work, and write down only what the next session must know.
 
-1. **The whole.** Reread the project's vision (its brief, its README, the user's own words). Does the latest piece serve it, or has one part been favoured over the rest?
+1. **The whole.** Reread the project's vision (its brief, its README, the user's own words). Does the latest piece serve it, or has one part been favoured over the rest? Read the owner's words in their field's sense before the software sense (11 Dec 2026: micro:meso:macro meant microcosm, middle world, macrocosm, and was first briefed as a records audit).
 2. **Disciplines.** Where the task is large enough to divide, was it divided by discipline (researcher or scholar,
    writer, builder, critic), each agent briefed as a persona with its own competence and perspective, their drafts kept
    apart and joined in one hand? A small task stays in one hand. The standing agents (`~/.claude/agents`: scholar,
