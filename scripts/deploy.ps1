@@ -181,6 +181,8 @@ Deploy-Symlink "claude\agents\lane-builder.md" (Join-Path $claudeDir 'agents\lan
 Deploy-Symlink "claude\agents\scholar.md" (Join-Path $claudeDir 'agents\scholar.md')
 Deploy-Symlink "claude\agents\writer.md" (Join-Path $claudeDir 'agents\writer.md')
 Deploy-Symlink "claude\agents\reader-critic.md" (Join-Path $claudeDir 'agents\reader-critic.md')
+# A second family's eye (lead-review item 2): Codex briefed and every finding verified (2026-12-14)
+Deploy-Symlink "claude\agents\nemesis.md" (Join-Path $claudeDir 'agents\nemesis.md')
 # The four auditors of the whole, each with one way of seeing (first run on Organon, 2026-11-20): the elements, the
 # page as a newcomer meets it, the words, the record
 foreach ($a in 'cartographer', 'visitor', 'philologist', 'archivist') {
