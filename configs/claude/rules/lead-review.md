@@ -9,7 +9,7 @@ it in the work, and write down only what the next session must know.
    writer, builder, critic), each agent briefed as a persona with its own competence and perspective, their drafts kept
    apart and joined in one hand? A small task stays in one hand. The standing agents (`~/.claude/agents`: scholar,
    writer, reader-critic, lane-builder, lane-critic, iconographer (visual language, Fable); indumati (Indumati Joshi, Jyotiṣī: Pārāśarī practice, the first sitting and the phalādeśa, Fable; the round table's Vedic lens stays `jyotishi` in oracle-harness);
-   for an audit of the whole, cartographer, visitor, philologist, archivist) carry their competence between tasks: when a role learns something
+   nemesis (an independent Codex review, verified); for an audit of the whole, cartographer, visitor, philologist, archivist) carry their competence between tasks: when a role learns something
    general, amend its definition, so the next one starts wiser.
 3. **The fresh eye.** Has someone who did not build it read the result as its reader would? Every finding applied, or
    declined with the reason said. The lead's own fixes after a review are the least reviewed work: rerun the critic's
@@ -20,7 +20,10 @@ it in the work, and write down only what the next session must know.
    critic, and each finder rereads its own findings. Every shared source (an agent's definition, a decision's plan, a
    book's prose, the lead's own rulings and lines) gets a reader who did not write it whenever it changes; a lesson is
    filed in every definition where the slip could recur, and where the old line lived. A confirmed finding becomes a
-   regression test, required on CI; the critic still writes new probes each round.
+   regression test, required on CI; the critic still writes new probes each round. A required check that failed or did not
+   finish is a finding, on main too, not weather: say whether it predates the branch, and look into any timeout or
+   repeated cancellation; a run superseded by a newer one counts only once its replacement passes (Organon, 14 Dec
+   2026: the check job was cut off at its time limit on every run for a week, main's included).
 4. **Measures.** Every number says what was measured and where its source stops. What is ours is said as ours.
 5. **Sign-offs.** Bring the user the proposal, why, why it might be wrong, confidence, and what would change your mind.
    Options that complement each other are built as one design; a choice is offered only when they exclude each other.
